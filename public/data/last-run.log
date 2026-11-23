@@ -1,18 +1,18 @@
-12:46:32 --- an
-12:46:32 download https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_mandats_actifs_organes/AMO10_deputes_actifs_mandats_actifs_organes.json.zip
-12:46:33 download https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip
-12:46:37 an: 574 élus, 314 scrutins, 709 Ko
-12:46:37 --- senat
-12:46:37 download https://data.senat.fr/data/senateurs/ODSEN_GENERAL.csv
-12:46:40 download https://data.senat.fr/data/senateurs/ODSEN_CUR_COMS.csv
-12:46:43 senat: 249 scrutins clés à récupérer
-12:47:58 senat: 348 élus, 248 scrutins, 338 Ko
-12:47:58 --- pe
-12:47:58 download https://github.com/HowTheyVote/data/releases/download/2026-11-15/members.csv.gz
-12:47:58 download https://github.com/HowTheyVote/data/releases/download/2026-11-15/group_memberships.csv.gz
-12:47:58 download https://github.com/HowTheyVote/data/releases/download/2026-11-15/national_parties.csv.gz
-12:47:58 download https://github.com/HowTheyVote/data/releases/download/2026-11-15/national_party_memberships.csv.gz
-12:47:58 download https://github.com/HowTheyVote/data/releases/download/2026-11-15/votes.csv.gz
-12:47:58 download https://github.com/HowTheyVote/data/releases/download/2026-11-15/oeil_subject_votes.csv.gz
-12:47:58 download https://github.com/HowTheyVote/data/releases/download/2026-11-15/member_votes.csv.gz
-12:48:10 pe: 720 élus, 665 scrutins, 1096 Ko
+14:40:54 --- an
+14:40:54 download https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_mandats_actifs_organes/AMO10_deputes_actifs_mandats_actifs_organes.json.zip
+14:40:55 download https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip
+14:40:58 an: 574 élus, 319 scrutins, 714 Ko
+14:40:58 --- senat
+14:40:58 download https://data.senat.fr/data/senateurs/ODSEN_GENERAL.csv
+14:41:00 download https://data.senat.fr/data/senateurs/ODSEN_CUR_COMS.csv
+14:41:03 senat: 253 scrutins clés à récupérer
+14:42:04 senat: 348 élus, 252 scrutins, 341 Ko
+14:42:04 --- pe
+14:42:04 download https://github.com/HowTheyVote/data/releases/download/2026-11-21/members.csv.gz
+14:42:04 download https://github.com/HowTheyVote/data/releases/download/2026-11-21/group_memberships.csv.gz
+14:42:04 download https://github.com/HowTheyVote/data/releases/download/2026-11-21/national_parties.csv.gz
+14:42:04 download https://github.com/HowTheyVote/data/releases/download/2026-11-21/national_party_memberships.csv.gz
+14:42:04 download https://github.com/HowTheyVote/data/releases/download/2026-11-21/votes.csv.gz
+14:42:04 download https://github.com/HowTheyVote/data/releases/download/2026-11-21/oeil_subject_votes.csv.gz
+14:42:04 download https://github.com/HowTheyVote/data/releases/download/2026-11-21/member_votes.csv.gz
+14:42:15 pe: 720 élus, 665 scrutins, 1096 Ko
