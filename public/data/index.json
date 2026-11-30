@@ -2,22 +2,22 @@
   "an": {
     "label": "Assemblée nationale",
     "members": 574,
-    "votes": 319,
-    "generatedAt": "2026-11-23T14:40:58.168Z",
-    "lastVote": "2026-11-19"
+    "votes": 326,
+    "generatedAt": "2026-11-30T15:29:26.388Z",
+    "lastVote": "2026-11-26"
   },
   "senat": {
     "label": "Sénat",
     "members": 348,
-    "votes": 252,
-    "generatedAt": "2026-11-23T14:42:04.484Z",
-    "lastVote": "2026-11-20"
+    "votes": 254,
+    "generatedAt": "2026-11-30T15:30:39.529Z",
+    "lastVote": "2026-11-29"
   },
   "pe": {
     "label": "Parlement européen",
     "members": 720,
-    "votes": 665,
-    "generatedAt": "2026-11-23T14:42:15.038Z",
-    "lastVote": "2026-11-12"
+    "votes": 702,
+    "generatedAt": "2026-11-30T15:30:59.504Z",
+    "lastVote": "2026-11-26"
   }
 }
